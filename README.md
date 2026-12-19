@@ -56,4 +56,4 @@ Rust 1.97 (pinned in `rust-toolchain.toml`). `cargo test` runs the unit tests an
 
 MIT, see [LICENSE](LICENSE). Copyright (c) 2026 Catalin Ilinca.
 
-By PITOMD. Questions and reports: support@pitomd.com.
+By PITOMD. Questions and reports: pito@hey.com.
